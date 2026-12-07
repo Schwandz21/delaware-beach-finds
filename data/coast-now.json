@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:57:44Z",
+  "generatedAt": "2026-12-07T02:38:02Z",
   "timezone": "America/New_York",
   "locations": [
     {
@@ -8,25 +8,33 @@
       "lat": 38.7746,
       "lon": -75.1393,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 59,
+        "period": "Tonight",
+        "temperature": 57,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "15 mph",
-        "windDirection": "E",
-        "isDaytime": true,
+        "shortForecast": "Rain",
+        "windSpeed": "20 to 30 mph",
+        "windDirection": "S",
+        "isDaytime": false,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false,
-        "precipProbability": 2
+        "precipProbability": 99
       },
       "alerts": {
-        "items": [],
+        "items": [
+          {
+            "event": "Wind Advisory",
+            "severity": "Moderate",
+            "headline": "Wind Advisory issued December 6 at 6:35PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab79e2c8ebdce301a18103f4ce85b23341c6932b.001.1",
+            "ends": "2026-12-07T17:00:00-05:00"
+          }
+        ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "tides": {
@@ -51,17 +59,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
         "temperatureF": 53.8,
-        "observedAt": "2026-12-06 12:48",
+        "observedAt": "2026-12-06 21:30",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       }
     },
@@ -71,25 +79,33 @@
       "lat": 38.7168,
       "lon": -75.076,
       "weather": {
-        "period": "Today",
-        "temperature": 60,
+        "period": "Tonight",
+        "temperature": 59,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "windSpeed": "15 mph",
-        "windDirection": "E",
-        "isDaytime": true,
+        "shortForecast": "Rain",
+        "windSpeed": "20 to 30 mph",
+        "windDirection": "S",
+        "isDaytime": false,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false,
-        "precipProbability": 2
+        "precipProbability": 99
       },
       "alerts": {
-        "items": [],
+        "items": [
+          {
+            "event": "Wind Advisory",
+            "severity": "Moderate",
+            "headline": "Wind Advisory issued December 6 at 6:35PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab79e2c8ebdce301a18103f4ce85b23341c6932b.001.1",
+            "ends": "2026-12-07T17:00:00-05:00"
+          }
+        ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "tides": {
@@ -114,17 +130,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
         "temperatureF": 53.8,
-        "observedAt": "2026-12-06 12:48",
+        "observedAt": "2026-12-06 21:30",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       }
     },
@@ -134,25 +150,33 @@
       "lat": 38.6884,
       "lon": -75.0755,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 60,
+        "period": "Tonight",
+        "temperature": 58,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "15 mph",
-        "windDirection": "E",
-        "isDaytime": true,
+        "shortForecast": "Rain",
+        "windSpeed": "20 to 30 mph",
+        "windDirection": "S",
+        "isDaytime": false,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false,
-        "precipProbability": 2
+        "precipProbability": 99
       },
       "alerts": {
-        "items": [],
+        "items": [
+          {
+            "event": "Wind Advisory",
+            "severity": "Moderate",
+            "headline": "Wind Advisory issued December 6 at 6:35PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab79e2c8ebdce301a18103f4ce85b23341c6932b.001.1",
+            "ends": "2026-12-07T17:00:00-05:00"
+          }
+        ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "tides": {
@@ -177,17 +201,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
         "temperatureF": 53.8,
-        "observedAt": "2026-12-06 12:48",
+        "observedAt": "2026-12-06 21:30",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       }
     },
@@ -197,25 +221,33 @@
       "lat": 38.5385,
       "lon": -75.0552,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 61,
+        "period": "Tonight",
+        "temperature": 60,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "15 mph",
-        "windDirection": "E",
-        "isDaytime": true,
+        "shortForecast": "Rain",
+        "windSpeed": "15 to 30 mph",
+        "windDirection": "S",
+        "isDaytime": false,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false,
-        "precipProbability": 2
+        "precipProbability": 99
       },
       "alerts": {
-        "items": [],
+        "items": [
+          {
+            "event": "Wind Advisory",
+            "severity": "Moderate",
+            "headline": "Wind Advisory issued December 6 at 6:35PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab79e2c8ebdce301a18103f4ce85b23341c6932b.001.1",
+            "ends": "2026-12-07T17:00:00-05:00"
+          }
+        ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "tides": {
@@ -245,17 +277,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 55.4,
-        "observedAt": "2026-12-06 12:48",
+        "temperatureF": 55.2,
+        "observedAt": "2026-12-06 21:30",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       }
     },
@@ -265,25 +297,33 @@
       "lat": 38.461,
       "lon": -75.051,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 60,
+        "period": "Tonight",
+        "temperature": 59,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "windSpeed": "15 mph",
-        "windDirection": "E",
-        "isDaytime": true,
+        "shortForecast": "Rain",
+        "windSpeed": "15 to 30 mph",
+        "windDirection": "S",
+        "isDaytime": false,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false,
-        "precipProbability": 2
+        "precipProbability": 99
       },
       "alerts": {
-        "items": [],
+        "items": [
+          {
+            "event": "Wind Advisory",
+            "severity": "Moderate",
+            "headline": "Wind Advisory issued December 6 at 6:35PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab79e2c8ebdce301a18103f4ce85b23341c6932b.001.1",
+            "ends": "2026-12-07T17:00:00-05:00"
+          }
+        ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "tides": {
@@ -313,17 +353,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 55.4,
-        "observedAt": "2026-12-06 12:48",
+        "temperatureF": 55.2,
+        "observedAt": "2026-12-06 21:30",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-06T17:57:44Z",
+        "fetchedAt": "2026-12-07T02:38:02Z",
         "stale": false
       }
     }
@@ -335,7 +375,7 @@
     "sourceUrl": "https://recwaters.dnrec.delaware.gov/",
     "infoUrl": "https://dnrec.delaware.gov/watershed-stewardship/assessment/recreational-water-monitoring/",
     "mode": "official-link",
-    "fetchedAt": "2026-12-06T17:57:44Z"
+    "fetchedAt": "2026-12-07T02:38:02Z"
   },
   "sources": [
     {
