@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:27:12Z",
+  "generatedAt": "2026-12-21T19:08:38Z",
   "timezone": "America/New_York",
   "locations": [
     {
@@ -8,25 +8,25 @@
       "lat": 38.7746,
       "lon": -75.1393,
       "weather": {
-        "period": "Tonight",
-        "temperature": 35,
+        "period": "This Afternoon",
+        "temperature": 54,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
-        "windSpeed": "5 to 15 mph",
-        "windDirection": "SW",
-        "isDaytime": false,
+        "shortForecast": "Sunny",
+        "windSpeed": "15 mph",
+        "windDirection": "NW",
+        "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false,
-        "precipProbability": 3
+        "precipProbability": 1
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "tides": {
@@ -34,39 +34,39 @@
         "stationName": "Lewes",
         "predictions": [
           {
-            "time": "2026-12-20 04:43",
+            "time": "2026-12-21 05:37",
             "type": "high",
-            "heightFt": 4.3
+            "heightFt": 4.6
           },
           {
-            "time": "2026-12-20 11:00",
+            "time": "2026-12-21 11:59",
             "type": "low",
-            "heightFt": 0.2
+            "heightFt": -0.1
           },
           {
-            "time": "2026-12-20 17:04",
+            "time": "2026-12-21 18:01",
             "type": "high",
-            "heightFt": 3.3
+            "heightFt": 3.4
           },
           {
-            "time": "2026-12-20 22:57",
+            "time": "2026-12-21 23:51",
             "type": "low",
-            "heightFt": -0.2
+            "heightFt": -0.4
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
         "temperatureF": 46.2,
-        "observedAt": "2026-12-20 19:18",
+        "observedAt": "2026-12-21 14:00",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       }
     },
@@ -76,25 +76,25 @@
       "lat": 38.7168,
       "lon": -75.076,
       "weather": {
-        "period": "Tonight",
-        "temperature": 40,
+        "period": "This Afternoon",
+        "temperature": 53,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Sunny",
         "windSpeed": "10 to 15 mph",
-        "windDirection": "SW",
-        "isDaytime": false,
+        "windDirection": "W",
+        "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false,
-        "precipProbability": 3
+        "precipProbability": 1
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "tides": {
@@ -102,39 +102,39 @@
         "stationName": "Lewes",
         "predictions": [
           {
-            "time": "2026-12-20 04:43",
+            "time": "2026-12-21 05:37",
             "type": "high",
-            "heightFt": 4.3
+            "heightFt": 4.6
           },
           {
-            "time": "2026-12-20 11:00",
+            "time": "2026-12-21 11:59",
             "type": "low",
-            "heightFt": 0.2
+            "heightFt": -0.1
           },
           {
-            "time": "2026-12-20 17:04",
+            "time": "2026-12-21 18:01",
             "type": "high",
-            "heightFt": 3.3
+            "heightFt": 3.4
           },
           {
-            "time": "2026-12-20 22:57",
+            "time": "2026-12-21 23:51",
             "type": "low",
-            "heightFt": -0.2
+            "heightFt": -0.4
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
         "temperatureF": 46.2,
-        "observedAt": "2026-12-20 19:18",
+        "observedAt": "2026-12-21 14:00",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       }
     },
@@ -144,25 +144,25 @@
       "lat": 38.6884,
       "lon": -75.0755,
       "weather": {
-        "period": "Tonight",
-        "temperature": 37,
+        "period": "This Afternoon",
+        "temperature": 54,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
-        "windSpeed": "10 to 15 mph",
-        "windDirection": "SW",
-        "isDaytime": false,
+        "shortForecast": "Sunny",
+        "windSpeed": "15 mph",
+        "windDirection": "W",
+        "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false,
-        "precipProbability": 3
+        "precipProbability": 1
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "tides": {
@@ -170,39 +170,39 @@
         "stationName": "Lewes",
         "predictions": [
           {
-            "time": "2026-12-20 04:43",
+            "time": "2026-12-21 05:37",
             "type": "high",
-            "heightFt": 4.3
+            "heightFt": 4.6
           },
           {
-            "time": "2026-12-20 11:00",
+            "time": "2026-12-21 11:59",
             "type": "low",
-            "heightFt": 0.2
+            "heightFt": -0.1
           },
           {
-            "time": "2026-12-20 17:04",
+            "time": "2026-12-21 18:01",
             "type": "high",
-            "heightFt": 3.3
+            "heightFt": 3.4
           },
           {
-            "time": "2026-12-20 22:57",
+            "time": "2026-12-21 23:51",
             "type": "low",
-            "heightFt": -0.2
+            "heightFt": -0.4
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
         "temperatureF": 46.2,
-        "observedAt": "2026-12-20 19:18",
+        "observedAt": "2026-12-21 14:00",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       }
     },
@@ -212,25 +212,25 @@
       "lat": 38.5385,
       "lon": -75.0552,
       "weather": {
-        "period": "Tonight",
-        "temperature": 42,
+        "period": "This Afternoon",
+        "temperature": 53,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
-        "windSpeed": "10 to 20 mph",
-        "windDirection": "SW",
-        "isDaytime": false,
+        "shortForecast": "Sunny",
+        "windSpeed": "10 to 15 mph",
+        "windDirection": "W",
+        "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false,
-        "precipProbability": 2
+        "precipProbability": 1
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "tides": {
@@ -238,39 +238,39 @@
         "stationName": "Ocean City Inlet",
         "predictions": [
           {
-            "time": "2026-12-20 04:04",
+            "time": "2026-12-21 04:59",
             "type": "high",
-            "heightFt": 2.2
+            "heightFt": 2.4
           },
           {
-            "time": "2026-12-20 10:20",
+            "time": "2026-12-21 11:21",
             "type": "low",
-            "heightFt": 0.1
+            "heightFt": 0.0
           },
           {
-            "time": "2026-12-20 16:09",
+            "time": "2026-12-21 17:04",
             "type": "high",
-            "heightFt": 1.7
+            "heightFt": 1.8
           },
           {
-            "time": "2026-12-20 22:06",
+            "time": "2026-12-21 23:02",
             "type": "low",
-            "heightFt": -0.3
+            "heightFt": -0.4
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 50.2,
-        "observedAt": "2026-12-20 19:18",
+        "temperatureF": 48.2,
+        "observedAt": "2026-12-21 14:00",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       }
     },
@@ -280,16 +280,16 @@
       "lat": 38.461,
       "lon": -75.051,
       "weather": {
-        "period": "Tonight",
-        "temperature": 42,
+        "period": "This Afternoon",
+        "temperature": 53,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Clear",
+        "shortForecast": "Sunny",
         "windSpeed": "10 to 15 mph",
-        "windDirection": "SW",
-        "isDaytime": false,
+        "windDirection": "W",
+        "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false,
         "precipProbability": 2
       },
@@ -298,7 +298,7 @@
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "tides": {
@@ -306,39 +306,39 @@
         "stationName": "Ocean City Inlet",
         "predictions": [
           {
-            "time": "2026-12-20 04:04",
+            "time": "2026-12-21 04:59",
             "type": "high",
-            "heightFt": 2.2
+            "heightFt": 2.4
           },
           {
-            "time": "2026-12-20 10:20",
+            "time": "2026-12-21 11:21",
             "type": "low",
-            "heightFt": 0.1
+            "heightFt": 0.0
           },
           {
-            "time": "2026-12-20 16:09",
+            "time": "2026-12-21 17:04",
             "type": "high",
-            "heightFt": 1.7
+            "heightFt": 1.8
           },
           {
-            "time": "2026-12-20 22:06",
+            "time": "2026-12-21 23:02",
             "type": "low",
-            "heightFt": -0.3
+            "heightFt": -0.4
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 50.2,
-        "observedAt": "2026-12-20 19:18",
+        "temperatureF": 48.2,
+        "observedAt": "2026-12-21 14:00",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-21T00:27:12Z",
+        "fetchedAt": "2026-12-21T19:08:38Z",
         "stale": false
       }
     }
@@ -350,7 +350,7 @@
     "sourceUrl": "https://recwaters.dnrec.delaware.gov/",
     "infoUrl": "https://dnrec.delaware.gov/watershed-stewardship/assessment/recreational-water-monitoring/",
     "mode": "official-link",
-    "fetchedAt": "2026-12-21T00:27:12Z"
+    "fetchedAt": "2026-12-21T19:08:38Z"
   },
   "sources": [
     {
