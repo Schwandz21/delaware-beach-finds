@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:58:19Z",
+  "generatedAt": "2026-12-24T16:35:27Z",
   "timezone": "America/New_York",
   "locations": [
     {
@@ -8,47 +8,47 @@
       "lat": 38.7746,
       "lon": -75.1393,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 65,
+        "period": "Today",
+        "temperature": 67,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "20 mph",
-        "windDirection": "SE",
+        "shortForecast": "Rain",
+        "windSpeed": "10 to 20 mph",
+        "windDirection": "S",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false,
-        "precipProbability": 4
+        "precipProbability": 98
       },
       "alerts": {
         "items": [
           {
-            "event": "Coastal Flood Advisory",
-            "severity": "Minor",
-            "headline": "Coastal Flood Advisory issued December 23 at 2:00PM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df519dbb9063046f14c9c536d012952d18c9b10d.005.1",
-            "ends": "2026-12-24T12:00:00-05:00"
-          },
-          {
             "event": "Wind Advisory",
             "severity": "Moderate",
-            "headline": "Wind Advisory issued December 23 at 1:55PM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.327284e040ba0908f3f00033cda05fdc3ec7da00.001.1",
+            "headline": "Wind Advisory issued December 24 at 8:59AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.677ec5c3145c45a34ae175e3afa605961574fffb.002.1",
             "ends": "2026-12-24T15:00:00-05:00"
+          },
+          {
+            "event": "Coastal Flood Advisory",
+            "severity": "Minor",
+            "headline": "Coastal Flood Advisory issued December 24 at 5:28AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.005.1",
+            "ends": "2026-12-24T12:00:00-05:00"
           },
           {
             "event": "Flood Watch",
             "severity": "Severe",
-            "headline": "Flood Watch issued December 23 at 1:54PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.763822410f0d51fb4ed61d23fc4fb6bc48f4c260.001.1",
+            "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
             "ends": "2026-12-25T07:00:00-05:00"
           }
         ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "tides": {
@@ -56,39 +56,39 @@
         "stationName": "Lewes",
         "predictions": [
           {
-            "time": "2026-12-23 00:45",
+            "time": "2026-12-24 01:39",
+            "type": "low",
+            "heightFt": -0.8
+          },
+          {
+            "time": "2026-12-24 08:19",
+            "type": "high",
+            "heightFt": 5.3
+          },
+          {
+            "time": "2026-12-24 14:43",
             "type": "low",
             "heightFt": -0.6
           },
           {
-            "time": "2026-12-23 07:25",
+            "time": "2026-12-24 20:49",
             "type": "high",
-            "heightFt": 5.2
-          },
-          {
-            "time": "2026-12-23 13:51",
-            "type": "low",
-            "heightFt": -0.5
-          },
-          {
-            "time": "2026-12-23 19:54",
-            "type": "high",
-            "heightFt": 3.5
+            "heightFt": 3.6
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
-        "temperatureF": 49.1,
-        "observedAt": "2026-12-23 16:48",
+        "temperatureF": 50.7,
+        "observedAt": "2026-12-24 11:24",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       }
     },
@@ -98,47 +98,47 @@
       "lat": 38.7168,
       "lon": -75.076,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 61,
+        "period": "Today",
+        "temperature": 65,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "20 mph",
-        "windDirection": "SE",
+        "shortForecast": "Rain",
+        "windSpeed": "10 to 25 mph",
+        "windDirection": "S",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false,
-        "precipProbability": 4
+        "precipProbability": 97
       },
       "alerts": {
         "items": [
           {
-            "event": "Coastal Flood Advisory",
-            "severity": "Minor",
-            "headline": "Coastal Flood Advisory issued December 23 at 2:00PM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df519dbb9063046f14c9c536d012952d18c9b10d.005.1",
-            "ends": "2026-12-24T12:00:00-05:00"
-          },
-          {
             "event": "Wind Advisory",
             "severity": "Moderate",
-            "headline": "Wind Advisory issued December 23 at 1:55PM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.327284e040ba0908f3f00033cda05fdc3ec7da00.001.1",
+            "headline": "Wind Advisory issued December 24 at 8:59AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.677ec5c3145c45a34ae175e3afa605961574fffb.002.1",
             "ends": "2026-12-24T15:00:00-05:00"
+          },
+          {
+            "event": "Coastal Flood Advisory",
+            "severity": "Minor",
+            "headline": "Coastal Flood Advisory issued December 24 at 5:28AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.005.1",
+            "ends": "2026-12-24T12:00:00-05:00"
           },
           {
             "event": "Flood Watch",
             "severity": "Severe",
-            "headline": "Flood Watch issued December 23 at 1:54PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.763822410f0d51fb4ed61d23fc4fb6bc48f4c260.001.1",
+            "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
             "ends": "2026-12-25T07:00:00-05:00"
           }
         ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "tides": {
@@ -146,39 +146,39 @@
         "stationName": "Lewes",
         "predictions": [
           {
-            "time": "2026-12-23 00:45",
+            "time": "2026-12-24 01:39",
+            "type": "low",
+            "heightFt": -0.8
+          },
+          {
+            "time": "2026-12-24 08:19",
+            "type": "high",
+            "heightFt": 5.3
+          },
+          {
+            "time": "2026-12-24 14:43",
             "type": "low",
             "heightFt": -0.6
           },
           {
-            "time": "2026-12-23 07:25",
+            "time": "2026-12-24 20:49",
             "type": "high",
-            "heightFt": 5.2
-          },
-          {
-            "time": "2026-12-23 13:51",
-            "type": "low",
-            "heightFt": -0.5
-          },
-          {
-            "time": "2026-12-23 19:54",
-            "type": "high",
-            "heightFt": 3.5
+            "heightFt": 3.6
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
-        "temperatureF": 49.1,
-        "observedAt": "2026-12-23 16:48",
+        "temperatureF": 50.7,
+        "observedAt": "2026-12-24 11:24",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       }
     },
@@ -188,47 +188,47 @@
       "lat": 38.6884,
       "lon": -75.0755,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 63,
+        "period": "Today",
+        "temperature": 66,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "20 mph",
-        "windDirection": "SE",
+        "shortForecast": "Rain",
+        "windSpeed": "10 to 25 mph",
+        "windDirection": "S",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false,
-        "precipProbability": 4
+        "precipProbability": 97
       },
       "alerts": {
         "items": [
           {
-            "event": "Coastal Flood Advisory",
-            "severity": "Minor",
-            "headline": "Coastal Flood Advisory issued December 23 at 2:00PM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df519dbb9063046f14c9c536d012952d18c9b10d.005.1",
-            "ends": "2026-12-24T12:00:00-05:00"
-          },
-          {
             "event": "Wind Advisory",
             "severity": "Moderate",
-            "headline": "Wind Advisory issued December 23 at 1:55PM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.327284e040ba0908f3f00033cda05fdc3ec7da00.001.1",
+            "headline": "Wind Advisory issued December 24 at 8:59AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.677ec5c3145c45a34ae175e3afa605961574fffb.002.1",
             "ends": "2026-12-24T15:00:00-05:00"
+          },
+          {
+            "event": "Coastal Flood Advisory",
+            "severity": "Minor",
+            "headline": "Coastal Flood Advisory issued December 24 at 5:28AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.005.1",
+            "ends": "2026-12-24T12:00:00-05:00"
           },
           {
             "event": "Flood Watch",
             "severity": "Severe",
-            "headline": "Flood Watch issued December 23 at 1:54PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.763822410f0d51fb4ed61d23fc4fb6bc48f4c260.001.1",
+            "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
             "ends": "2026-12-25T07:00:00-05:00"
           }
         ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "tides": {
@@ -236,39 +236,39 @@
         "stationName": "Lewes",
         "predictions": [
           {
-            "time": "2026-12-23 00:45",
+            "time": "2026-12-24 01:39",
+            "type": "low",
+            "heightFt": -0.8
+          },
+          {
+            "time": "2026-12-24 08:19",
+            "type": "high",
+            "heightFt": 5.3
+          },
+          {
+            "time": "2026-12-24 14:43",
             "type": "low",
             "heightFt": -0.6
           },
           {
-            "time": "2026-12-23 07:25",
+            "time": "2026-12-24 20:49",
             "type": "high",
-            "heightFt": 5.2
-          },
-          {
-            "time": "2026-12-23 13:51",
-            "type": "low",
-            "heightFt": -0.5
-          },
-          {
-            "time": "2026-12-23 19:54",
-            "type": "high",
-            "heightFt": 3.5
+            "heightFt": 3.6
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "water": {
         "station": "8557380",
         "stationName": "Lewes",
-        "temperatureF": 49.1,
-        "observedAt": "2026-12-23 16:48",
+        "temperatureF": 50.7,
+        "observedAt": "2026-12-24 11:24",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       }
     },
@@ -278,47 +278,47 @@
       "lat": 38.5385,
       "lon": -75.0552,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 60,
+        "period": "Today",
+        "temperature": 64,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "20 mph",
-        "windDirection": "SE",
+        "shortForecast": "Rain",
+        "windSpeed": "15 to 25 mph",
+        "windDirection": "S",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false,
-        "precipProbability": 4
+        "precipProbability": 98
       },
       "alerts": {
         "items": [
           {
-            "event": "Coastal Flood Advisory",
-            "severity": "Minor",
-            "headline": "Coastal Flood Advisory issued December 23 at 2:00PM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df519dbb9063046f14c9c536d012952d18c9b10d.005.1",
-            "ends": "2026-12-24T12:00:00-05:00"
-          },
-          {
             "event": "Wind Advisory",
             "severity": "Moderate",
-            "headline": "Wind Advisory issued December 23 at 1:55PM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.327284e040ba0908f3f00033cda05fdc3ec7da00.001.1",
+            "headline": "Wind Advisory issued December 24 at 8:59AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.677ec5c3145c45a34ae175e3afa605961574fffb.002.1",
             "ends": "2026-12-24T15:00:00-05:00"
+          },
+          {
+            "event": "Coastal Flood Advisory",
+            "severity": "Minor",
+            "headline": "Coastal Flood Advisory issued December 24 at 5:28AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.005.1",
+            "ends": "2026-12-24T12:00:00-05:00"
           },
           {
             "event": "Flood Watch",
             "severity": "Severe",
-            "headline": "Flood Watch issued December 23 at 1:54PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.763822410f0d51fb4ed61d23fc4fb6bc48f4c260.001.1",
+            "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
             "ends": "2026-12-25T07:00:00-05:00"
           }
         ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "tides": {
@@ -326,34 +326,39 @@
         "stationName": "Ocean City Inlet",
         "predictions": [
           {
-            "time": "2026-12-23 06:52",
-            "type": "high",
-            "heightFt": 2.6
+            "time": "2026-12-24 00:51",
+            "type": "low",
+            "heightFt": -0.6
           },
           {
-            "time": "2026-12-23 13:08",
+            "time": "2026-12-24 07:48",
+            "type": "high",
+            "heightFt": 2.7
+          },
+          {
+            "time": "2026-12-24 13:59",
             "type": "low",
             "heightFt": -0.2
           },
           {
-            "time": "2026-12-23 18:55",
+            "time": "2026-12-24 19:52",
             "type": "high",
             "heightFt": 1.9
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 51.4,
-        "observedAt": "2026-12-23 16:48",
+        "temperatureF": 52.2,
+        "observedAt": "2026-12-24 11:24",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       }
     },
@@ -363,47 +368,47 @@
       "lat": 38.461,
       "lon": -75.051,
       "weather": {
-        "period": "This Afternoon",
-        "temperature": 60,
+        "period": "Today",
+        "temperature": 63,
         "temperatureUnit": "F",
-        "shortForecast": "Cloudy",
-        "windSpeed": "20 mph",
-        "windDirection": "SE",
+        "shortForecast": "Rain",
+        "windSpeed": "15 to 25 mph",
+        "windDirection": "S",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false,
-        "precipProbability": 4
+        "precipProbability": 98
       },
       "alerts": {
         "items": [
           {
-            "event": "Coastal Flood Advisory",
-            "severity": "Minor",
-            "headline": "Coastal Flood Advisory issued December 23 at 2:00PM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df519dbb9063046f14c9c536d012952d18c9b10d.005.1",
-            "ends": "2026-12-24T12:00:00-05:00"
-          },
-          {
             "event": "Wind Advisory",
             "severity": "Moderate",
-            "headline": "Wind Advisory issued December 23 at 1:55PM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.327284e040ba0908f3f00033cda05fdc3ec7da00.001.1",
+            "headline": "Wind Advisory issued December 24 at 8:59AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.677ec5c3145c45a34ae175e3afa605961574fffb.002.1",
             "ends": "2026-12-24T15:00:00-05:00"
+          },
+          {
+            "event": "Coastal Flood Advisory",
+            "severity": "Minor",
+            "headline": "Coastal Flood Advisory issued December 24 at 5:28AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.005.1",
+            "ends": "2026-12-24T12:00:00-05:00"
           },
           {
             "event": "Flood Watch",
             "severity": "Severe",
-            "headline": "Flood Watch issued December 23 at 1:54PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.763822410f0d51fb4ed61d23fc4fb6bc48f4c260.001.1",
+            "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
             "ends": "2026-12-25T07:00:00-05:00"
           }
         ],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "tides": {
@@ -411,34 +416,39 @@
         "stationName": "Ocean City Inlet",
         "predictions": [
           {
-            "time": "2026-12-23 06:52",
-            "type": "high",
-            "heightFt": 2.6
+            "time": "2026-12-24 00:51",
+            "type": "low",
+            "heightFt": -0.6
           },
           {
-            "time": "2026-12-23 13:08",
+            "time": "2026-12-24 07:48",
+            "type": "high",
+            "heightFt": 2.7
+          },
+          {
+            "time": "2026-12-24 13:59",
             "type": "low",
             "heightFt": -0.2
           },
           {
-            "time": "2026-12-23 18:55",
+            "time": "2026-12-24 19:52",
             "type": "high",
             "heightFt": 1.9
           }
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 51.4,
-        "observedAt": "2026-12-23 16:48",
+        "temperatureF": 52.2,
+        "observedAt": "2026-12-24 11:24",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-23T21:58:19Z",
+        "fetchedAt": "2026-12-24T16:35:27Z",
         "stale": false
       }
     }
@@ -450,7 +460,7 @@
     "sourceUrl": "https://recwaters.dnrec.delaware.gov/",
     "infoUrl": "https://dnrec.delaware.gov/watershed-stewardship/assessment/recreational-water-monitoring/",
     "mode": "official-link",
-    "fetchedAt": "2026-12-23T21:58:19Z"
+    "fetchedAt": "2026-12-24T16:35:27Z"
   },
   "sources": [
     {
