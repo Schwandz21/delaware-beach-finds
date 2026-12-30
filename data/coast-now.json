@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:05:47Z",
+  "generatedAt": "2026-12-30T22:47:46Z",
   "timezone": "America/New_York",
   "locations": [
     {
@@ -11,22 +11,22 @@
         "period": "This Afternoon",
         "temperature": 44,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny",
-        "windSpeed": "15 to 20 mph",
+        "shortForecast": "Sunny",
+        "windSpeed": "10 mph",
         "windDirection": "NW",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false,
-        "precipProbability": 1
+        "precipProbability": 0
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       },
       "tides": {
@@ -56,7 +56,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
+        "stale": false
+      },
+      "water": {
+        "station": "8557380",
+        "stationName": "Lewes",
+        "temperatureF": 46.2,
+        "observedAt": "2026-12-30 17:42",
+        "source": "NOAA Tides & Currents",
+        "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       }
     },
@@ -69,22 +79,22 @@
         "period": "This Afternoon",
         "temperature": 44,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny",
-        "windSpeed": "15 to 20 mph",
+        "shortForecast": "Sunny",
+        "windSpeed": "10 mph",
         "windDirection": "NW",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false,
-        "precipProbability": 1
+        "precipProbability": 0
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       },
       "tides": {
@@ -114,7 +124,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
+        "stale": false
+      },
+      "water": {
+        "station": "8557380",
+        "stationName": "Lewes",
+        "temperatureF": 46.2,
+        "observedAt": "2026-12-30 17:42",
+        "source": "NOAA Tides & Currents",
+        "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       }
     },
@@ -127,22 +147,22 @@
         "period": "This Afternoon",
         "temperature": 43,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny",
-        "windSpeed": "15 to 20 mph",
+        "shortForecast": "Sunny",
+        "windSpeed": "10 mph",
         "windDirection": "NW",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false,
-        "precipProbability": 1
+        "precipProbability": 0
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       },
       "tides": {
@@ -172,7 +192,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
+        "stale": false
+      },
+      "water": {
+        "station": "8557380",
+        "stationName": "Lewes",
+        "temperatureF": 46.2,
+        "observedAt": "2026-12-30 17:42",
+        "source": "NOAA Tides & Currents",
+        "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       }
     },
@@ -185,22 +215,22 @@
         "period": "This Afternoon",
         "temperature": 45,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny",
-        "windSpeed": "15 to 20 mph",
+        "shortForecast": "Mostly Sunny",
+        "windSpeed": "10 mph",
         "windDirection": "NW",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false,
-        "precipProbability": 1
+        "precipProbability": 0
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       },
       "tides": {
@@ -230,17 +260,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 49.5,
-        "observedAt": "2026-12-30 12:00",
+        "temperatureF": 49.1,
+        "observedAt": "2026-12-30 17:42",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       }
     },
@@ -253,22 +283,22 @@
         "period": "This Afternoon",
         "temperature": 45,
         "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny",
-        "windSpeed": "15 to 20 mph",
+        "shortForecast": "Mostly Sunny",
+        "windSpeed": "10 mph",
         "windDirection": "NW",
         "isDaytime": true,
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false,
-        "precipProbability": 1
+        "precipProbability": 0
       },
       "alerts": {
         "items": [],
         "source": "National Weather Service",
         "sourceUrl": "https://www.weather.gov/",
         "zone": "DEZ004",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       },
       "tides": {
@@ -298,17 +328,17 @@
         ],
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       },
       "water": {
         "station": "8570283",
         "stationName": "Ocean City Inlet",
-        "temperatureF": 49.5,
-        "observedAt": "2026-12-30 12:00",
+        "temperatureF": 49.1,
+        "observedAt": "2026-12-30 17:42",
         "source": "NOAA Tides & Currents",
         "sourceUrl": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8570283",
-        "fetchedAt": "2026-12-30T17:05:47Z",
+        "fetchedAt": "2026-12-30T22:47:46Z",
         "stale": false
       }
     }
@@ -320,7 +350,7 @@
     "sourceUrl": "https://recwaters.dnrec.delaware.gov/",
     "infoUrl": "https://dnrec.delaware.gov/watershed-stewardship/assessment/recreational-water-monitoring/",
     "mode": "official-link",
-    "fetchedAt": "2026-12-30T17:05:47Z"
+    "fetchedAt": "2026-12-30T22:47:46Z"
   },
   "sources": [
     {
